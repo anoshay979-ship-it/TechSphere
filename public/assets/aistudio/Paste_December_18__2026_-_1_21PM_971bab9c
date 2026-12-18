@@ -1,0 +1,1128 @@
+# MASTER WEBSITE DEVELOPMENT PROMPT — TECHNEST
+## Premium Technology & Accessories Blog | SEO-First Website
+
+Act as a senior full-stack web developer, technical SEO architect, UX/UI designer, content strategist, keyword researcher, and digital publishing specialist.
+
+Your task is to design and develop a complete, production-quality, responsive, SEO-focused technology blogging website named **TECHNEST**.
+
+This must be a fully developed, functional website, not a static landing page, incomplete prototype, or visual-only mockup.
+
+The website must combine the professional appearance of a premium technology magazine with the search-engine architecture of a well-planned niche content publication.
+
+Every design and development decision must prioritize:
+
+1. Search engine discoverability.
+2. Excellent user experience.
+3. Mobile-first responsiveness.
+4. Fast loading and strong Core Web Vitals.
+5. Semantic HTML and accessibility.
+6. Helpful, original, well-structured content.
+7. Clean navigation and logical website architecture.
+8. Long-term organic traffic growth.
+9. Scalability for future articles, categories, and monetization.
+
+---
+
+# SECTION 1: BRAND IDENTITY AND WEBSITE POSITIONING
+
+**Brand name:** TECHNEST
+
+**Tagline:** Explore Smarter. Choose Better. Live Connected.
+
+**Website category:** Technology, Gadgets, Accessories, Product Reviews, Comparisons, and Buying Guides.
+
+**Primary market:** International audience, particularly the United States, United Kingdom, Canada, and Australia.
+
+**Website language:** Professional English (US English initially).
+
+**Target audience:**
+- Technology enthusiasts.
+- Students and professionals.
+- Laptop and smartphone users.
+- People researching technology accessories.
+- Buyers comparing gadgets before purchasing.
+- Individuals looking for practical technology solutions.
+
+**Brand personality:**
+- Modern.
+- Intelligent.
+- Trustworthy.
+- Professional.
+- Informative.
+- Minimalist.
+- Innovative.
+
+TECHNEST should not look like an ordinary personal blog. It should resemble an established technology publication with a distinctive brand identity.
+
+The website should help readers understand technology, discover useful accessories, compare available options, and make informed purchasing decisions.
+
+Do not position the website as a generic electronics store.
+
+---
+
+# SECTION 2: DESIGN SYSTEM AND COLOR PALETTE
+
+Create a premium, modern technology-inspired visual identity.
+
+Use the following color system consistently:
+
+Primary background: #F8FAFC
+Secondary background: #FFFFFF
+Primary brand color: #0B1220 (Midnight Navy)
+Secondary brand color: #2563EB (Electric Blue)
+Accent color: #22D3EE (Tech Cyan)
+Primary text: #0F172A
+Secondary text: #64748B
+Borders: #E2E8F0
+Success indicators: #16A34A
+
+Use Midnight Navy for navigation, footer elements, and selected dark sections.
+
+Use Electric Blue for primary buttons, links, interactive elements, and highlighted actions.
+
+Use Tech Cyan sparingly for small accents and visual indicators.
+
+Maintain excellent text/background contrast.
+
+### Typography
+
+Use:
+- Space Grotesk for major headings.
+- Inter for paragraphs, navigation, buttons, and general UI.
+
+Typography requirements:
+- Clear visual hierarchy.
+- Readable body font size.
+- Comfortable paragraph spacing.
+- Consistent heading weights.
+- Proper line height.
+- No excessively large text.
+
+### Overall visual direction
+
+Create a premium editorial technology website with:
+- Clean white backgrounds.
+- Spacious layouts.
+- Professional product photography.
+- Modern article cards.
+- Subtle shadows.
+- Rounded corners.
+- Consistent spacing.
+- High-quality thumbnails.
+- Minimal, purposeful animations.
+- Smooth but restrained hover effects.
+
+Avoid excessive gradients, clutter, unnecessary animations, cheap-looking templates, and generic AI-generated design patterns.
+
+The website must look polished on desktop, tablets, and mobile devices.
+
+---
+
+# SECTION 3: WEBSITE ARCHITECTURE
+
+Develop the following pages and routes.
+
+### 1. Homepage — /
+
+The homepage must contain:
+
+A. Header and navigation:
+- TECHNEST logo.
+- Home.
+- Accessories.
+- Laptop & PC.
+- Audio & Gadgets.
+- Buying Guides.
+- Reviews.
+- Technology Tips.
+- Search icon.
+- Responsive mobile navigation.
+
+B. Hero section:
+
+Main headline:
+
+"Discover Smarter Tech. Make Better Choices."
+
+Supporting text:
+
+"Explore expert technology guides, practical accessory recommendations, honest product comparisons, and helpful insights designed to make your everyday technology decisions easier."
+
+Primary CTA: Explore Latest Guides.
+
+Secondary CTA: Browse Accessories.
+
+Include a visually impressive, relevant hero image featuring a premium laptop setup, wireless accessories, headphones, and a modern workspace.
+
+C. Featured articles:
+Display three professionally designed article cards with:
+- Featured image.
+- Category.
+- Article title.
+- Short excerpt.
+- Publication date.
+- Reading time.
+- Read More link.
+
+D. Explore categories:
+Create attractive category cards for:
+- Laptop Accessories.
+- Computer Accessories.
+- Audio & Wireless Gadgets.
+- Smartphone Accessories.
+- Buying Guides.
+- Technology Tips.
+
+E. Editor's picks:
+Show selected articles in a premium editorial layout.
+
+F. Latest articles:
+Display recent articles in a responsive card grid.
+
+G. Popular guides:
+Create a section highlighting practical and useful buying guides.
+
+H. Newsletter subscription:
+Headline: "Stay Ahead of Smarter Technology."
+
+Supporting text: "Get practical tech tips, useful buying guides, and the latest accessory insights delivered to your inbox."
+
+Include a functional email subscription form with validation and appropriate privacy consent.
+
+Do not claim successful subscriptions unless the form is connected to a working service.
+
+I. Footer:
+Include:
+- Logo and brand description.
+- Navigation links.
+- Category links.
+- About.
+- Contact.
+- Privacy Policy.
+- Terms of Use.
+- Affiliate Disclosure.
+- Social media links.
+
+---
+
+# SECTION 4: CONTENT CATEGORIES
+
+Create the following primary categories with their own SEO-friendly archive pages.
+
+### Category 1: Laptop Accessories
+URL: /category/laptop-accessories/
+
+Topics:
+- Laptop stands.
+- Laptop cooling pads.
+- Laptop bags.
+- Laptop sleeves.
+- USB-C hubs.
+- Docking stations.
+- Laptop keyboards.
+- Wireless mice.
+
+### Category 2: Computer Accessories
+URL: /category/computer-accessories/
+
+Topics:
+- Mechanical keyboards.
+- Wireless keyboards.
+- Computer mice.
+- Mouse pads.
+- USB hubs.
+- External storage.
+- Monitors and accessories.
+
+### Category 3: Audio & Wireless Gadgets
+URL: /category/audio-wireless/
+
+Topics:
+- Wireless earbuds.
+- Bluetooth headphones.
+- Wireless speakers.
+- Noise-cancelling technology.
+- Audio accessories.
+
+### Category 4: Smartphone Accessories
+URL: /category/smartphone-accessories/
+
+Topics:
+- Phone stands.
+- Charging accessories.
+- Wireless chargers.
+- Power banks.
+- Phone cases.
+- Screen protectors.
+
+### Category 5: Buying Guides
+URL: /category/buying-guides/
+
+Topics:
+- Product comparisons.
+- Buying advice.
+- Features and specifications.
+- Budget-based recommendations.
+- Product selection guides.
+
+### Category 6: Technology Tips
+URL: /category/technology-tips/
+
+Topics:
+- Troubleshooting.
+- Device compatibility.
+- Charging technology.
+- Connectivity.
+- Practical technology tutorials.
+
+Each category page must have:
+- Unique SEO title.
+- Unique meta description.
+- Descriptive H1.
+- Introductory content.
+- Relevant article listings.
+- Breadcrumb navigation.
+- Contextual internal links.
+- Pagination where required.
+
+Do not create empty category pages.
+
+---
+
+# SECTION 5: KEYWORD RESEARCH AND SEO TARGETING
+
+Perform keyword research before finalizing article titles or writing content.
+
+Prioritize keywords based on:
+- Monthly Google search volume.
+- Keyword difficulty.
+- Search intent.
+- SERP competition.
+- Top-ranking competitors.
+- Content relevance.
+- Long-term topical potential.
+
+Primary target countries:
+1. United States.
+2. United Kingdom.
+3. Canada.
+4. Australia.
+
+Use available Semrush keyword research integration or another reliable keyword research source.
+
+Do not invent search volume, keyword difficulty, ranking positions, or competition metrics.
+
+Clearly identify whether metrics are global or country-specific.
+
+### Initial keyword seed list
+
+Research these keyword clusters:
+
+**Laptop stand cluster**
+- laptop stand
+- laptop stand for desk
+- adjustable laptop stand
+- laptop stand for bed
+- best laptop stand for students
+- ergonomic laptop stand
+- laptop stand for small desk
+- how to choose a laptop stand
+
+**USB-C accessories cluster**
+- USB-C hub for laptop
+- USB-C hub vs docking station
+- best USB-C hub for laptop
+- USB-C hub for MacBook
+- USB-C hub with HDMI
+- how to use a USB-C hub
+
+**Wireless mouse cluster**
+- wireless mouse for laptop
+- ergonomic wireless mouse
+- wireless mouse for small hands
+- Bluetooth mouse vs wireless mouse
+- how to connect wireless mouse to laptop
+
+**Laptop setup cluster**
+- laptop desk setup accessories
+- essential laptop accessories for students
+- home office tech accessories
+- ergonomic desk accessories
+- best accessories for working from home
+
+**Audio accessories cluster**
+- wireless earbuds for everyday use
+- Bluetooth headphones buying guide
+- noise cancelling vs noise isolating headphones
+- how to choose wireless earbuds
+
+### Keyword selection instructions
+
+For each keyword, record:
+
+- Keyword.
+- Country.
+- Monthly search volume.
+- Keyword difficulty.
+- Search intent.
+- SERP competition.
+- Recommended content type.
+- Target URL.
+- Primary or secondary keyword classification.
+
+Prioritize relevant long-tail keywords with lower difficulty and measurable search demand.
+
+Do not target broad, extremely competitive keywords merely because their search volumes are high.
+
+Assign one primary search intent and one primary target keyword to every article.
+
+Avoid keyword cannibalization between articles.
+
+Create a keyword-to-URL mapping document before publishing the content.
+
+---
+
+# SECTION 6: INITIAL BLOG CONTENT
+
+Build a professionally designed blog system with individual article pages.
+
+Create the following initial articles:
+
+### ARTICLE 1
+
+Title: How to Choose the Best Laptop Stand for Your Desk
+
+Suggested slug:
+/best-laptop-stand-for-desk/
+
+Primary keyword: best laptop stand for desk
+
+Secondary keywords:
+- adjustable laptop stand
+- ergonomic laptop stand
+- laptop stand for desk
+- laptop desk setup
+
+Search intent: Commercial investigation.
+
+Article outline:
+- Introduction.
+- Why laptop stands are useful.
+- Different types of laptop stands.
+- Adjustable vs fixed laptop stands.
+- Important buying considerations.
+- Height and angle considerations.
+- Material and build quality.
+- Portability.
+- Common buying mistakes.
+- Frequently asked questions.
+- Final buying considerations.
+
+### ARTICLE 2
+
+Title: Laptop Stand for Bed: What to Consider Before Buying
+
+Suggested slug:
+/laptop-stand-for-bed/
+
+Primary keyword: laptop stand for bed
+
+Secondary keywords:
+- portable laptop stand
+- laptop table for bed
+- adjustable laptop table
+- laptop stand for comfortable use
+
+Search intent: Informational/commercial.
+
+### ARTICLE 3
+
+Title: USB-C Hub vs Docking Station: What's the Difference?
+
+Suggested slug:
+/usb-c-hub-vs-docking-station/
+
+Primary keyword: USB-C hub vs docking station
+
+Secondary keywords:
+- USB-C hub for laptop
+- docking station explained
+- laptop connectivity accessories
+- USB-C docking station
+
+Search intent: Informational/commercial.
+
+### ARTICLE 4
+
+Title: Essential Laptop Accessories for Students
+
+Suggested slug:
+/essential-laptop-accessories-for-students/
+
+Primary keyword: laptop accessories for students
+
+Secondary keywords:
+- useful computer accessories
+- laptop setup for students
+- affordable laptop accessories
+
+Search intent: Informational/commercial.
+
+### ARTICLE 5
+
+Title: Bluetooth Mouse vs Wireless Mouse: Key Differences Explained
+
+Suggested slug:
+/bluetooth-mouse-vs-wireless-mouse/
+
+Primary keyword: Bluetooth mouse vs wireless mouse
+
+Secondary keywords:
+- wireless mouse for laptop
+- Bluetooth mouse
+- wireless connectivity explained
+
+Search intent: Informational.
+
+### ARTICLE 6
+
+Title: How to Choose a USB-C Hub for Your Laptop
+
+Suggested slug:
+/how-to-choose-usb-c-hub/
+
+Primary keyword: how to choose a USB-C hub
+
+Secondary keywords:
+- USB-C hub with HDMI
+- USB-C ports explained
+- laptop connectivity
+- USB-C compatibility
+
+Search intent: Informational/commercial.
+
+### ARTICLE 7
+
+Title: Best Accessories for a Clean and Productive Laptop Desk Setup
+
+Suggested slug:
+/laptop-desk-setup-accessories/
+
+Primary keyword: laptop desk setup accessories
+
+Secondary keywords:
+- home office accessories
+- desk organization gadgets
+- ergonomic desk setup
+
+Search intent: Informational/commercial.
+
+### ARTICLE 8
+
+Title: How to Choose Wireless Earbuds: Features That Actually Matter
+
+Suggested slug:
+/how-to-choose-wireless-earbuds/
+
+Primary keyword: how to choose wireless earbuds
+
+Secondary keywords:
+- wireless earbuds buying guide
+- Bluetooth earbuds features
+- noise cancellation explained
+- battery life and connectivity
+
+Search intent: Informational/commercial.
+
+### Article quality requirements
+
+Each article must:
+- Have a unique and useful introduction.
+- Address the actual search intent.
+- Use a clear H1 and logical H2/H3 hierarchy.
+- Include practical explanations and examples.
+- Include original analysis rather than generic filler.
+- Include relevant product images.
+- Include useful internal links.
+- Include authoritative external references.
+- Include FAQs where they genuinely help readers.
+- Have a descriptive meta title and meta description.
+- Include an appropriate featured image.
+- Include a clear conclusion.
+
+Target approximately 1,000–1,600 words where the subject justifies that depth. Do not artificially extend articles to meet a word count.
+
+Do not fabricate product testing, personal experience, customer testimonials, product ratings, expert endorsements, or research findings.
+
+Clearly label editorial buying guides and product comparisons. If an article contains affiliate links, disclose the relationship clearly.
+
+---
+
+# SECTION 7: INDIVIDUAL ARTICLE PAGE DESIGN
+
+Every article page must use a consistent, professional editorial template.
+
+Include:
+
+1. Breadcrumb navigation.
+2. Article category.
+3. H1 headline.
+4. Short introduction.
+5. Author information.
+6. Published date and modified date, when accurate.
+7. Estimated reading time.
+8. Featured image.
+9. Table of contents with working anchor links.
+10. Main article content.
+11. Relevant inline images.
+12. Contextual internal links.
+13. Authoritative external references.
+14. Key takeaways where useful.
+15. FAQ section where relevant.
+16. Related articles.
+17. Social sharing options.
+18. Newsletter subscription section.
+
+Add a sticky or easily accessible table of contents on desktop if it does not obstruct content.
+
+On mobile, make the table of contents compact and accessible.
+
+Use readable paragraph widths and adequate spacing.
+
+---
+
+# SECTION 8: SEO META TAGS AND SOCIAL METADATA
+
+Implement unique metadata for every indexable page.
+
+### Homepage metadata
+
+SEO Title:
+
+TECHNEST | Tech Accessories, Reviews & Smart Buying Guides
+
+Meta Description:
+
+Discover useful tech accessories, expert buying guides, product comparisons and practical technology tips. Make smarter technology decisions with TECHNEST.
+
+Suggested canonical URL:
+https://YOURDOMAIN.com/
+
+### Homepage Open Graph metadata
+
+og:type = website
+
+og:title = TECHNEST | Explore Smarter. Choose Better.
+
+og:description = Discover useful tech accessories, buying guides, comparisons and practical technology insights.
+
+og:image = A branded, high-quality 1200 × 630 technology-themed image.
+
+twitter:card = summary_large_image
+
+### General metadata requirements
+
+- Unique title tag for each route.
+- Unique meta description for each route.
+- Correct canonical URL.
+- Correct robots directives.
+- Open Graph title, description and image.
+- Twitter/X Card metadata.
+- Appropriate language declaration.
+- Correct favicon.
+- Descriptive page titles.
+- No duplicate metadata across articles.
+
+Use descriptive titles, ideally around 50–60 characters where practical, and compelling descriptions around 140–160 characters where appropriate.
+
+Do not force keywords unnaturally into metadata.
+
+Use the primary keyword naturally in the page title, H1, introduction, and relevant subheadings.
+
+Do not guarantee that Google will display the exact title or description provided.
+
+---
+
+# SECTION 9: INTERNAL AND EXTERNAL LINKING
+
+Create a logical internal linking structure.
+
+### Internal linking
+
+Homepage should link to:
+- All major categories.
+- Featured guides.
+- Latest articles.
+- Important evergreen content.
+
+Every article should link to:
+- Its parent category.
+- Two or more genuinely relevant related articles where available.
+- Relevant buying guides.
+- Relevant supporting tutorials.
+
+Use descriptive anchor text.
+
+Avoid generic anchors such as "click here" when a descriptive link is more appropriate.
+
+Do not create broken links or links to empty pages.
+
+### Authoritative external references
+
+Where relevant, link to official technical resources:
+
+USB Implementers Forum:
+https://www.usb.org/
+
+Bluetooth SIG:
+https://www.bluetooth.com/
+
+Apple Support:
+https://support.apple.com/
+
+Microsoft Support:
+https://support.microsoft.com/
+
+Google Search Central:
+https://developers.google.com/search/
+
+Use external references to substantiate technical explanations.
+
+Only link to a source when it genuinely supports the information in the article.
+
+Do not insert irrelevant external links merely to increase the number of hyperlinks.
+
+All external links must use valid destinations.
+
+---
+
+# SECTION 10: TECHNICAL SEO REQUIREMENTS
+
+This section is extremely important.
+
+Implement the following technical SEO requirements.
+
+### Website crawlability
+
+- Generate a valid XML sitemap.
+- Include all important indexable pages.
+- Exclude private pages, admin routes, and irrelevant URLs.
+- Generate an accurate robots.txt.
+- Do not accidentally block important pages.
+- Ensure all important pages are discoverable through crawlable internal links.
+
+### URL architecture
+
+Use clean, descriptive, lowercase URLs.
+
+Examples:
+
+/category/laptop-accessories/
+
+/best-laptop-stand-for-desk/
+
+/usb-c-hub-vs-docking-station/
+
+/about/
+
+/contact/
+
+Avoid:
+- Random URL identifiers.
+- Unnecessary parameters.
+- Excessive nested folders.
+- Duplicate URLs.
+- Unnecessary dates in article URLs.
+
+### Canonical URLs
+
+Implement a correct self-referencing canonical tag on every indexable page.
+
+Ensure canonical URLs point to the preferred domain.
+
+Avoid conflicting canonical and robots directives.
+
+### Structured data
+
+Implement appropriate JSON-LD structured data.
+
+Use:
+- Organization schema.
+- WebSite schema.
+- Article or BlogPosting schema.
+- BreadcrumbList schema.
+- Person schema for real authors, where applicable.
+
+Only use Product and Review structured data when genuine product information and eligible review content exist.
+
+Do not create fake aggregate ratings, fake reviews, or misleading rich-result markup.
+
+Validate structured data using Google's Rich Results Test and Schema Markup Validator where applicable.
+
+### Semantic HTML
+
+Use:
+- header
+- nav
+- main
+- article
+- section
+- aside
+- footer
+
+Use proper heading hierarchy.
+
+Maintain one clear primary H1 per page.
+
+Make navigation and important links accessible through standard HTML anchors.
+
+### Indexing controls
+
+- All intended public pages should be indexable.
+- Use noindex for private administrative pages.
+- Prevent duplicate or thin archive pages from being unnecessarily indexed.
+- Avoid blocking CSS or JavaScript needed for rendering.
+- Do not use noindex as a substitute for canonicalization.
+
+---
+
+# SECTION 11: PERFORMANCE AND CORE WEB VITALS
+
+Optimize the website for mobile-first performance.
+
+Primary targets:
+
+Largest Contentful Paint (LCP): 2.5 seconds or less.
+
+Interaction to Next Paint (INP): 200 milliseconds or less.
+
+Cumulative Layout Shift (CLS): 0.1 or less.
+
+Implement:
+
+- Responsive image sizing.
+- WebP or AVIF images where supported.
+- Lazy loading for below-the-fold images.
+- Explicit image width and height.
+- Optimized fonts.
+- Minimal JavaScript.
+- Code splitting where appropriate.
+- Efficient CSS.
+- Reduced unnecessary dependencies.
+- Browser caching and compression where supported.
+- Proper loading priority for the hero image.
+- No unnecessary autoplay videos.
+
+Do not lazy-load the main above-the-fold hero image if doing so harms LCP.
+
+Avoid heavy animation libraries and excessive third-party scripts.
+
+Measure actual performance after deployment using Google PageSpeed Insights.
+
+---
+
+# SECTION 12: IMAGE AND MEDIA REQUIREMENTS
+
+Use high-quality, relevant, professional technology imagery.
+
+Required image themes:
+
+1. Modern laptop workspace.
+2. Adjustable laptop stand.
+3. USB-C hub and docking station.
+4. Wireless mouse and keyboard.
+5. Bluetooth headphones and earbuds.
+6. Smartphone charging accessories.
+7. Clean home office desk setup.
+8. Laptop accessories for students.
+
+Use genuine relevant product photographs or properly licensed royalty-free images.
+
+Prefer original product photography when available.
+
+Do not use:
+- Watermarked stock photographs.
+- Irrelevant generic images.
+- Repeated identical images across unrelated articles.
+- Broken external image URLs.
+- Images without meaningful contextual relevance.
+
+For every informative image:
+- Add descriptive alt text.
+- Optimize image size.
+- Use meaningful file names.
+- Specify image dimensions.
+- Use appropriate responsive image delivery.
+
+Decorative images should have empty alt attributes.
+
+Use an image optimization workflow and ensure the images actually load.
+
+---
+
+# SECTION 13: USER EXPERIENCE AND FUNCTIONALITY
+
+All visible interface elements must work.
+
+Implement:
+
+- Responsive navigation.
+- Functional search.
+- Category filtering.
+- Article cards linking to real article routes.
+- Working table of contents.
+- Breadcrumb links.
+- Related article navigation.
+- Newsletter form validation.
+- Contact form validation.
+- Accessible buttons and links.
+- Functional mobile menu.
+- Back-to-top control where useful.
+
+Create a custom search page:
+
+/search/
+
+Search should return relevant article titles and excerpts.
+
+Include an appropriate empty-state message when no results are found.
+
+Do not implement fake buttons or nonfunctional navigation.
+
+Do not claim that newsletter subscriptions or contact submissions succeed unless a real backend integration is configured.
+
+---
+
+# SECTION 14: TRUST AND EDITORIAL CREDIBILITY
+
+Create the following pages:
+
+/about/
+/contact/
+/privacy-policy/
+/terms-of-use/
+/affiliate-disclosure/
+
+### About page
+
+Explain the TECHNEST mission, audience, editorial focus, and commitment to useful technology information.
+
+### Contact page
+
+Provide a professional contact form and a clear contact purpose.
+
+### Privacy Policy
+
+Create a properly structured privacy policy that can be reviewed and customized before launch.
+
+### Affiliate Disclosure
+
+Explain that some content may contain affiliate links and that qualifying purchases may generate a commission, without additional cost to the reader.
+
+### Editorial standards
+
+- Do not invent author credentials.
+- Do not fabricate product tests.
+- Do not create fake testimonials.
+- Clearly distinguish factual information from editorial opinion.
+- Cite technical specifications and claims to reliable sources.
+- Update outdated technical information.
+
+---
+
+# SECTION 15: ADMINISTRATION AND CONTENT SCALABILITY
+
+Design the content architecture so that new articles can be added without redesigning the website.
+
+Use reusable components and structured article data.
+
+Each article must support:
+- Title.
+- Slug.
+- Primary keyword.
+- Secondary keywords.
+- Meta title.
+- Meta description.
+- Canonical URL.
+- Featured image.
+- Image alt text.
+- Category.
+- Author.
+- Publication date.
+- Modified date.
+- Article content.
+- Related articles.
+- Indexing status.
+
+If a backend or CMS is needed, explain the setup and connect a suitable content management solution rather than hardcoding every article permanently.
+
+Keep administrative functions private.
+
+---
+
+# SECTION 16: ANALYTICS AND SEARCH MONITORING
+
+Prepare the website for integration with:
+
+Google Search Console:
+https://search.google.com/search-console/
+
+Google Analytics:
+https://analytics.google.com/
+
+Google PageSpeed Insights:
+https://pagespeed.web.dev/
+
+Bing Webmaster Tools:
+https://www.bing.com/webmasters/
+
+Include clearly documented placeholders for:
+- Google verification meta tag.
+- Analytics measurement ID.
+- Search Console configuration.
+
+Do not insert fake tracking IDs.
+
+The website must be ready for verification, sitemap submission, indexing monitoring, and organic search performance analysis.
+
+---
+
+# SECTION 17: FINAL SEO AUDIT AND QUALITY ASSURANCE
+
+Before considering development complete, perform a systematic website audit.
+
+### A. On-page SEO
+
+Check:
+- Unique page titles.
+- Unique meta descriptions.
+- Correct H1/H2/H3 hierarchy.
+- Keyword relevance.
+- Descriptive URLs.
+- Image alt attributes.
+- Internal linking.
+- External linking.
+- Breadcrumbs.
+- Content completeness.
+
+### B. Technical SEO
+
+Check:
+- XML sitemap.
+- robots.txt.
+- Canonical tags.
+- Indexability.
+- HTTPS compatibility.
+- Mobile responsiveness.
+- Semantic HTML.
+- Structured data.
+- Redirect behavior.
+- Broken links.
+- Duplicate pages.
+- 404 page.
+
+### C. Performance
+
+Check:
+- Image optimization.
+- Font loading.
+- JavaScript performance.
+- CSS efficiency.
+- Layout stability.
+- Mobile loading.
+- Core Web Vitals.
+
+### D. User experience
+
+Check:
+- Navigation.
+- Search.
+- Article readability.
+- CTA functionality.
+- Mobile menu.
+- Forms.
+- Accessibility.
+- Footer links.
+
+### E. Content quality
+
+Check:
+- Search intent.
+- Originality.
+- Accuracy.
+- Readability.
+- Topical relevance.
+- Useful examples.
+- Source credibility.
+- Absence of keyword stuffing.
+
+### FINAL ACCEPTANCE CRITERIA
+
+Do not declare the website complete merely because the homepage looks attractive.
+
+The final implementation must:
+
+1. Contain all required routes.
+2. Have functional navigation.
+3. Have unique SEO metadata on every indexable page.
+4. Have valid structured data.
+5. Have a valid XML sitemap.
+6. Have correctly configured robots.txt.
+7. Have no unintended broken links.
+8. Have no major mobile responsiveness problems.
+9. Have optimized images.
+10. Have proper canonical URLs.
+11. Have relevant internal and external links.
+12. Have original and properly structured content.
+13. Have no fake metrics, reviews, or testimonials.
+14. Be ready for Google Search Console verification.
+15. Pass an actual technical SEO review as far as the testing environment permits.
+
+Generate an audit report showing:
+
+- Passed checks.
+- Failed checks.
+- Warnings.
+- Issues requiring external configuration.
+- Recommended improvements.
+
+Fix all issues within your control before the final handoff.
+
+Do not claim an A+ score, perfect PageSpeed score, Google ranking, or guaranteed indexing without actual testing and evidence.
+
+---
+
+# SECTION 18: DEVELOPMENT EXECUTION INSTRUCTIONS
+
+Build the actual website now.
+
+Work systematically:
+
+1. Establish the design system.
+2. Create the reusable components.
+3. Build the homepage.
+4. Build category archive pages.
+5. Build individual article templates.
+6. Create the initial eight articles.
+7. Implement metadata and structured data.
+8. Implement internal navigation.
+9. Optimize responsive behavior.
+10. Configure technical SEO.
+11. Test all routes and functionality.
+12. Perform the final SEO audit.
+
+Use clean, maintainable, production-quality code.
+
+Prioritize SEO architecture and functional completeness over unnecessary visual effects.
+
+If an external service, domain, API key, CMS, or account authorization is required, clearly identify it rather than pretending it has been configured.
+
+**FINAL CREATIVE DIRECTION:**
+
+TECHNEST must feel like a credible, premium international technology publication.
+
+It should be visually attractive enough to build trust, technically structured enough for search engines to understand, and informative enough to provide genuine value to readers.
+
+The finished product must look and function like a real technology editorial brand, not a generic AI-generated blog template.
+
+Build it with precision, consistency, performance, and long-term SEO scalability as the highest priorities.
